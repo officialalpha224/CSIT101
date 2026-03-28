@@ -1,0 +1,48 @@
+/* General Styles */
+body {
+    font-family: Arial, sans-serif;
+    line-height: 1.6;
+    color: #333;
+    margin: 0;
+    /* Shared Background Image */
+    background-image: url('images/backgroundcat.jpg');
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+    background-size: cover;
+}
+
+/* Container for content to ensure readability over background */
+main, header, footer {
+    background-color: rgba(255, 255, 255, 0.9);
+    max-width: 800px;
+    margin: 20px auto;
+    padding: 20px;
+    border-radius: 8px;
+}
+
+/* Header & Nav */
+header { text-align: center; }
+nav ul { padding: 0; list-style-type: none; }
+nav ul li { display: inline; margin: 0 10px; }
+nav a { text-decoration: none; color: #0056b3; font-weight: bold; }
+nav a:hover { text-decoration: underline; color: #004494; }
+
+/* Current Page Highlight */
+.current {
+    background-color: #e0f7fa;
+    padding: 5px 10px;
+    border-radius: 4px;
+    color: #00796b;
+}
+
+/* Image Styling */
+img {
+    max-width: 100%;
+    height: auto;
+    display: block;
+    margin: 10px auto;
+    border: 2px solid #ddd;
+}
+
+/* Footer */
+footer { text-align: center; font-size: 0.9em; }
